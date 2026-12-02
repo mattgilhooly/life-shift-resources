@@ -478,30 +478,50 @@ blockquote.quote-card {
   background: var(--surface);
   border: 1px solid var(--border);
   border-radius: 18px;
-  padding: 28px 24px;
+  padding: 32px 28px;
   margin: 0 0 16px;
-  display: flex;
-  flex-direction: column;
-  gap: 14px;
-  box-shadow: 0 0 40px -18px var(--accent-glow);
-}
-.assets-feature .resource-title { font-size: 22px; }
-.assets-previews {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  gap: 10px;
-}
-.assets-previews a {
-  display: block;
-  aspect-ratio: 4/5;
-  border-radius: 10px;
+  grid-template-columns: 1fr 1.1fr;
+  gap: 28px;
+  align-items: center;
+  box-shadow: 0 0 40px -18px var(--accent-glow);
   overflow: hidden;
-  border: 1px solid var(--border-soft);
-  background: var(--bg2);
 }
-.assets-previews img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.assets-copy { display: flex; flex-direction: column; gap: 14px; }
+.assets-feature .resource-title { font-size: 24px; }
+.assets-count {
+  display: inline-flex; align-items: baseline; gap: 8px;
+  width: fit-content; padding: 6px 14px; border-radius: 999px;
+  background: var(--accent-glow); border: 1px solid var(--border);
+  font-size: 13px; color: var(--fg);
+}
+.assets-count strong { font-family: var(--font-display); font-size: 20px; color: var(--accent); }
 .assets-list { font-size: 13px; color: var(--fg-muted); line-height: 1.6; }
-@media (max-width: 640px) { .assets-previews { grid-template-columns: repeat(2, 1fr); } }
+.assets-fan {
+  position: relative; display: block; height: 300px;
+  text-decoration: none;
+}
+.assets-fan img {
+  position: absolute; top: 50%; left: 50%;
+  width: 190px; border-radius: 10px;
+  border: 1px solid rgba(255,255,255,0.12);
+  box-shadow: 0 18px 40px -12px rgba(0,0,0,0.75);
+  transition: transform .35s ease;
+}
+.assets-fan .fan-left  { transform: translate(-50%,-50%) translateX(-105px) rotate(-11deg); }
+.assets-fan .fan-right { transform: translate(-50%,-50%) translateX(105px) rotate(11deg); }
+.assets-fan .fan-front { transform: translate(-50%,-50%) translateY(-6px); z-index: 2; width: 210px; }
+.assets-fan:hover .fan-left  { transform: translate(-50%,-50%) translateX(-125px) rotate(-15deg); }
+.assets-fan:hover .fan-right { transform: translate(-50%,-50%) translateX(125px) rotate(15deg); }
+.assets-fan:hover .fan-front { transform: translate(-50%,-50%) translateY(-14px) scale(1.03); }
+@media (max-width: 760px) {
+  .assets-feature { grid-template-columns: 1fr; }
+  .assets-fan { height: 240px; order: -1; }
+  .assets-fan img { width: 140px; }
+  .assets-fan .fan-front { width: 156px; }
+  .assets-fan .fan-left  { transform: translate(-50%,-50%) translateX(-78px) rotate(-11deg); }
+  .assets-fan .fan-right { transform: translate(-50%,-50%) translateX(78px) rotate(11deg); }
+}
 .resource-icon {
   font-size: 28px;
   line-height: 1;
@@ -918,16 +938,18 @@ footer {
     <div id="artwork-card-container"></div>
 
     <div class="assets-feature">
-      <p class="eyebrow">Your Social Kit</p>
-      <div class="resource-title">Digital Assets</div>
-      <div class="assets-previews">
-        <a href="https://www.dropbox.com/scl/fo/ms2tmqtm2oje6ju8p84lc/ALhqTs5dXmdXMiTCJCwAA6s?rlkey=xgpmlxvb3jv635eehx5attlg7&dl=0" target="_blank" rel="noopener"><img src="https://www.dropbox.com/scl/fo/ms2tmqtm2oje6ju8p84lc/ALhqTs5dXmdXMiTCJCwAA6s/305_carol-lin_guest-graphic.png?rlkey=xgpmlxvb3jv635eehx5attlg7&raw=1" alt="Guest graphic" loading="lazy" onerror="this.onerror=null;this.src='https://megaphone-images.spotifycdn.com/podcasts/96ca25d8-dfb9-11f1-973e-d70aa20b1b08/image/86d7b6c590b015339cca7ae20fa399df.jpg?ixlib=rails-4.3.1&max-w=600&max-h=600&fit=crop&auto=format,compress'"></a>
-        <a href="https://www.dropbox.com/scl/fo/ms2tmqtm2oje6ju8p84lc/ALhqTs5dXmdXMiTCJCwAA6s?rlkey=xgpmlxvb3jv635eehx5attlg7&dl=0" target="_blank" rel="noopener"><img src="https://www.dropbox.com/scl/fo/ms2tmqtm2oje6ju8p84lc/ALhqTs5dXmdXMiTCJCwAA6s/305_carol-lin_quote-card-1-ig.png?rlkey=xgpmlxvb3jv635eehx5attlg7&raw=1" alt="Quote card" loading="lazy" onerror="this.parentElement.remove()"></a>
-        <a href="https://www.dropbox.com/scl/fo/ms2tmqtm2oje6ju8p84lc/ALhqTs5dXmdXMiTCJCwAA6s?rlkey=xgpmlxvb3jv635eehx5attlg7&dl=0" target="_blank" rel="noopener"><img src="https://www.dropbox.com/scl/fo/ms2tmqtm2oje6ju8p84lc/ALhqTs5dXmdXMiTCJCwAA6s/305_carol-lin_quote-card-3-ig.png?rlkey=xgpmlxvb3jv635eehx5attlg7&raw=1" alt="Quote card" loading="lazy" onerror="this.parentElement.remove()"></a>
-        <a href="https://www.dropbox.com/scl/fo/ms2tmqtm2oje6ju8p84lc/ALhqTs5dXmdXMiTCJCwAA6s?rlkey=xgpmlxvb3jv635eehx5attlg7&dl=0" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/4xKIpdDfe5c/hqdefault.jpg" alt="YouTube thumbnail" loading="lazy" onerror="this.onerror=null;this.src='headshot-carol-lin.jpg'"></a>
+      <div class="assets-copy">
+        <p class="eyebrow">Your Social Kit</p>
+        <div class="resource-title">Digital Assets</div>
+        <span class="assets-count"><strong>23</strong> ready-to-post assets</span>
+        <p class="assets-list">11 short reels, 3 quote cards in Instagram and LinkedIn sizes, your guest graphic, the poem graphic, the episode cover art, an end card clip, and the YouTube thumbnail.</p>
+        <a href="https://www.dropbox.com/scl/fo/ms2tmqtm2oje6ju8p84lc/ALhqTs5dXmdXMiTCJCwAA6s?rlkey=xgpmlxvb3jv635eehx5attlg7&dl=0" target="_blank" rel="noopener" class="btn btn-primary" style="width:fit-content">Open the folder</a>
       </div>
-      <p class="assets-list">Inside the folder: your guest graphic, three quote cards sized for Instagram and LinkedIn, the poem graphic, the episode cover art, a short end card clip, and the YouTube thumbnail.</p>
-      <a href="https://www.dropbox.com/scl/fo/ms2tmqtm2oje6ju8p84lc/ALhqTs5dXmdXMiTCJCwAA6s?rlkey=xgpmlxvb3jv635eehx5attlg7&dl=0" target="_blank" rel="noopener" class="btn btn-primary" style="width:fit-content">Open the folder</a>
+      <a class="assets-fan" href="https://www.dropbox.com/scl/fo/ms2tmqtm2oje6ju8p84lc/ALhqTs5dXmdXMiTCJCwAA6s?rlkey=xgpmlxvb3jv635eehx5attlg7&dl=0" target="_blank" rel="noopener" aria-label="Open the Digital Assets folder">
+        <img class="fan-left" src="social-carol-lin-poem.jpg" alt="Poem graphic" loading="lazy">
+        <img class="fan-right" src="social-carol-lin-quote.jpg" alt="Quote card" loading="lazy">
+        <img class="fan-front" src="social-carol-lin-guest-graphic.jpg" alt="Guest graphic" loading="lazy">
+      </a>
     </div>
 
     <div class="resources-grid">
