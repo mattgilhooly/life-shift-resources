@@ -474,6 +474,34 @@ blockquote.quote-card {
   transition: border-color 0.2s;
 }
 .resource-card:hover { border-color: var(--border); }
+.assets-feature {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  padding: 28px 24px;
+  margin: 0 0 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  box-shadow: 0 0 40px -18px var(--accent-glow);
+}
+.assets-feature .resource-title { font-size: 22px; }
+.assets-previews {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+}
+.assets-previews a {
+  display: block;
+  aspect-ratio: 4/5;
+  border-radius: 10px;
+  overflow: hidden;
+  border: 1px solid var(--border-soft);
+  background: var(--bg2);
+}
+.assets-previews img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.assets-list { font-size: 13px; color: var(--fg-muted); line-height: 1.6; }
+@media (max-width: 640px) { .assets-previews { grid-template-columns: repeat(2, 1fr); } }
 .resource-icon {
   font-size: 28px;
   line-height: 1;
@@ -889,6 +917,19 @@ footer {
     <!-- Artwork card (rendered by script from EPISODE.artwork) -->
     <div id="artwork-card-container"></div>
 
+    <div class="assets-feature">
+      <p class="eyebrow">Your Social Kit</p>
+      <div class="resource-title">Digital Assets</div>
+      <div class="assets-previews">
+        <a href="https://www.dropbox.com/scl/fo/ms2tmqtm2oje6ju8p84lc/ALhqTs5dXmdXMiTCJCwAA6s?rlkey=xgpmlxvb3jv635eehx5attlg7&dl=0" target="_blank" rel="noopener"><img src="https://www.dropbox.com/scl/fo/ms2tmqtm2oje6ju8p84lc/ALhqTs5dXmdXMiTCJCwAA6s/305_carol-lin_guest-graphic.png?rlkey=xgpmlxvb3jv635eehx5attlg7&raw=1" alt="Guest graphic" loading="lazy" onerror="this.onerror=null;this.src='https://megaphone-images.spotifycdn.com/podcasts/96ca25d8-dfb9-11f1-973e-d70aa20b1b08/image/86d7b6c590b015339cca7ae20fa399df.jpg?ixlib=rails-4.3.1&max-w=600&max-h=600&fit=crop&auto=format,compress'"></a>
+        <a href="https://www.dropbox.com/scl/fo/ms2tmqtm2oje6ju8p84lc/ALhqTs5dXmdXMiTCJCwAA6s?rlkey=xgpmlxvb3jv635eehx5attlg7&dl=0" target="_blank" rel="noopener"><img src="https://www.dropbox.com/scl/fo/ms2tmqtm2oje6ju8p84lc/ALhqTs5dXmdXMiTCJCwAA6s/305_carol-lin_quote-card-1-ig.png?rlkey=xgpmlxvb3jv635eehx5attlg7&raw=1" alt="Quote card" loading="lazy" onerror="this.parentElement.remove()"></a>
+        <a href="https://www.dropbox.com/scl/fo/ms2tmqtm2oje6ju8p84lc/ALhqTs5dXmdXMiTCJCwAA6s?rlkey=xgpmlxvb3jv635eehx5attlg7&dl=0" target="_blank" rel="noopener"><img src="https://www.dropbox.com/scl/fo/ms2tmqtm2oje6ju8p84lc/ALhqTs5dXmdXMiTCJCwAA6s/305_carol-lin_quote-card-3-ig.png?rlkey=xgpmlxvb3jv635eehx5attlg7&raw=1" alt="Quote card" loading="lazy" onerror="this.parentElement.remove()"></a>
+        <a href="https://www.dropbox.com/scl/fo/ms2tmqtm2oje6ju8p84lc/ALhqTs5dXmdXMiTCJCwAA6s?rlkey=xgpmlxvb3jv635eehx5attlg7&dl=0" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/4xKIpdDfe5c/hqdefault.jpg" alt="YouTube thumbnail" loading="lazy" onerror="this.onerror=null;this.src='headshot-carol-lin.jpg'"></a>
+      </div>
+      <p class="assets-list">Inside the folder: your guest graphic, three quote cards sized for Instagram and LinkedIn, the poem graphic, the episode cover art, a short end card clip, and the YouTube thumbnail.</p>
+      <a href="https://www.dropbox.com/scl/fo/ms2tmqtm2oje6ju8p84lc/ALhqTs5dXmdXMiTCJCwAA6s?rlkey=xgpmlxvb3jv635eehx5attlg7&dl=0" target="_blank" rel="noopener" class="btn btn-primary" style="width:fit-content">Open the folder</a>
+    </div>
+
     <div class="resources-grid">
       <div class="resource-card">
         <div class="resource-icon">🎬</div>
@@ -903,12 +944,6 @@ footer {
         <div class="resource-desc">Your episode audio, ready to use in reels, clips, or wherever you need it.</div>
         <p class="resource-credit">Please credit Matt Gilhooly and The Life Shift if audio is used in other assets.</p>
         <a href="https://www.dropbox.com/scl/fi/sy1jfiihyw9qng66tktxd/Carol-Lin.mp3?rlkey=nsi2wvtyxfh80uwkw32oi6qta&dl=1" class="btn btn-ghost" style="width:fit-content;margin-top:4px">Download MP3</a>
-      </div>
-      <div class="resource-card">
-        <div class="resource-icon">🖼️</div>
-        <div class="resource-title">Digital Assets</div>
-        <div class="resource-desc">Episode images and graphics, including cover art, square crops, and everything you need for social posts.</div>
-        <a href="https://www.dropbox.com/scl/fo/ms2tmqtm2oje6ju8p84lc/ALhqTs5dXmdXMiTCJCwAA6s?rlkey=xgpmlxvb3jv635eehx5attlg7&dl=0" target="_blank" rel="noopener" class="btn btn-ghost" style="width:fit-content;margin-top:4px">Open Folder</a>
       </div>
     </div>
   </div>
