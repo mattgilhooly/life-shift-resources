@@ -594,6 +594,7 @@ blockquote.quote-card {
   overflow: hidden;
   backdrop-filter: blur(4px);
 }
+.playlist-card.playlist-card-lg { padding: 0; overflow: hidden; border-radius: 16px; }
 .playlist-label {
   padding: 16px 20px 12px;
   display: flex;
@@ -779,6 +780,7 @@ footer {
     <a class="subnav-link" href="#quotes">Quotes</a>
     <a class="subnav-link" href="#portrait">Energy Portrait</a>
     <a class="subnav-link" href="#downloads">Downloads</a>
+    <a class="subnav-link" href="#playlist">Playlist</a>
     <a class="subnav-link" href="#connect">Connect</a>
   </div>
 </nav>
@@ -983,6 +985,21 @@ footer {
 
 <div class="divider"></div>
 
+<!-- Episode Playlist -->
+<section class="section" id="playlist">
+  <div class="container">
+    <div class="section-header">
+      <p class="eyebrow">Episode Playlist</p>
+      <h2 class="section-title">Songs inspired by our conversation</h2>
+    </div>
+    <div class="playlist-card playlist-card-lg">
+      <iframe style="border-radius:12px;display:block" src="https://open.spotify.com/embed/playlist/08R5gYb6ufjbcWHxKlmXzK?utm_source=generator" width="100%" height="452" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
 <!-- About the Show -->
 <section class="section" id="connect">
   <div class="container">
@@ -1004,15 +1021,6 @@ footer {
           <p class="eyebrow">Newsletter</p>
           <p>The Life Shift newsletter with stories, reflections, and what's coming next. For listeners who want to go a little deeper.</p>
           <a href="https://thelifeshiftpodcast.beehiiv.com/" target="_blank" class="btn btn-primary" style="width:100%;justify-content:center">Subscribe Free</a>
-        </div>
-        <div style="margin-top:16px">
-          <div class="playlist-card">
-            <div class="playlist-label">
-              <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor" style="color:var(--accent)"><path d="M12 2C6.477 2 2 6.477 2 12s4.477 10 10 10 10-4.477 10-10S17.523 2 12 2zm4.586 14.424a.622.622 0 01-.856.207c-2.348-1.435-5.304-1.76-8.785-.964a.622.622 0 01-.277-1.215c3.809-.87 7.076-.496 9.712 1.116a.622.622 0 01.206.856zm1.223-2.723a.778.778 0 01-1.07.257c-2.687-1.652-6.785-2.131-9.965-1.166a.778.778 0 01-.966-.519.777.777 0 01.519-.966c3.632-1.102 8.147-.568 11.225 1.324a.778.778 0 01.257 1.07zm.105-2.835C14.692 8.95 9.375 8.775 6.297 9.71a.934.934 0 11-.543-1.788c3.533-1.072 9.404-.865 13.115 1.338a.934.934 0 01-.954 1.606z"/></svg>
-              <span class="eyebrow">Episode Playlist</span>
-            </div>
-            <iframe style="border-radius:0" src="https://open.spotify.com/embed/playlist/08R5gYb6ufjbcWHxKlmXzK?utm_source=generator" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
-          </div>
         </div>
       </div>
     </div>
