@@ -631,9 +631,27 @@ blockquote.quote-card {
 
 /* ── From the host ─────────────────────────────────────────────────────────── */
 .host-note {
+  display: flex;
+  align-items: flex-start;
+  gap: 24px;
+}
+.host-cover {
+  flex: 0 0 auto;
+  display: block;
+  width: 140px;
+  text-decoration: none;
+}
+.host-cover:hover { text-decoration: none; }
+.host-cover img {
+  width: 140px;
+  height: auto;
+  border-radius: 4px;
+  box-shadow: 0 10px 28px -12px rgba(0,0,0,0.75);
+}
+.host-copy {
   max-width: 56ch;
 }
-.host-note p {
+.host-copy p {
   font-size: 14px;
   color: var(--fg-muted);
   line-height: 1.7;
@@ -769,6 +787,8 @@ footer {
   .artwork-card { grid-template-columns: 1fr; }
   .artwork-img, .artwork-img-placeholder { width: 100%; aspect-ratio: 16/7; border-radius: 0; }
   .subnav-link { padding: 10px 12px; font-size: 9px; }
+  .host-note { flex-direction: column; gap: 18px; }
+  .host-cover, .host-cover img { width: 120px; }
 }
 </style>
 </head>
@@ -1061,8 +1081,13 @@ footer {
       <h2 class="section-title">From the host</h2>
     </div>
     <div class="host-note">
-      <p>I've spent 300+ conversations listening to how people rebuild after loss. My memoir, The Long Messy Way Back, is about losing my mom at eight and finding my way back. It's out March 20, 2027.</p>
-      <a href="https://mattgilhooly.com/book/" target="_blank" rel="noopener" class="btn btn-ghost">Learn more</a>
+      <a class="host-cover" href="https://mattgilhooly.com/book/" target="_blank" rel="noopener">
+        <img src="assets/the-long-messy-way-back-cover.jpg" alt="The Long Messy Way Back by Matt Gilhooly, book cover" width="140" height="216">
+      </a>
+      <div class="host-copy">
+        <p>I've spent 300+ conversations listening to how people rebuild after loss. My memoir, The Long Messy Way Back, is about losing my mom at eight and finding my way back. It's out March 20, 2027.</p>
+        <a href="https://mattgilhooly.com/book/" target="_blank" rel="noopener" class="btn btn-ghost">Learn more</a>
+      </div>
     </div>
   </div>
 </section>
